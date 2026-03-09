@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<body>
+    <h1>Evento do Mouse</h1>
+    <div id="box"
+    style="width: 200px;height: 100px;padding: 16px;border: 1px solid #000">Passe o mouse em cima da imagem!</div>
+
+    <script>
+        const box = document.getElementById("box");
+        box.addEventListener("mouseover", function()
+    {
+        box.innerHTML = "Mouse está sobre mim"
+    });
+        box.addEventListener("mouseout", function()
+    {
+        box.innerHTML = "Mouse está fora";
+    });
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Interação</h2>
+
+<ul>
+    <li id="sobre">Sobre</li>
+</ul>
+
+<p id="mensagem"></p>
+
+<script>
+
+let sobre = document.getElementById("sobre");
+let mensagem = document.getElementById("mensagem");
+
+sobre.addEventListener("click", function(){
+    mensagem.innerText = "Você acessou informações do Icaro.";
+});
+
+</script>
+
+</body>
+</html>
